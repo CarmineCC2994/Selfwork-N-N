@@ -1,0 +1,56 @@
+.header {
+    background-image: url('/media/piantinella.webp');
+    height: 150vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    filter: none;
+}
+
+.box {
+    border: dotted #1b4332 2px;
+    color: #1b4332;
+    min-height: 250px;
+    max-width: 250px;
+    transition: all 0.5s;
+    cursor: pointer;
+    margin: 10px;
+}
+
+.box:hover {
+    border: 3px solid #1b4332;
+    transform: translateY(-10px);
+}
+
+.icon {
+    font-size: 50px;
+    color: #2d6a4f;
+}
+
+.userHeight {
+    height: 70vh;
+}
+
+.cardImg {
+    height: 250px;
+    object-position: center;
+}
+
+.carinello {
+    background-image: linear-gradient(rgba(15, 42, 30, 0.78), rgba(15, 42, 30, 0.78)), url('/media/carinello.webp');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    padding: 2.5rem 1rem;
+}
+
+.albero {
+
+    background-image: url('/media/alberello.jpg');
+    height: 150vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    filter: none;
+}
